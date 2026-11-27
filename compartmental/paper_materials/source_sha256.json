@@ -1,0 +1,12 @@
+{
+  "compartmental/results/reconstruction.json": "f00a6d587f557f43f0fa968a1aea58d3ae99ca1244301d5af712a888e97607c2",
+  "compartmental/results/symbolic_four.json": "ae07e67d7e7c5460b70b69f52d99691401c73d3f6f9513e575493f19bc5d0ada",
+  "compartmental/results/proof_audit.json": "fa907153531550088a94aa34975c75d01f071159ea95cbce5dc95881b73cbfc3",
+  "compartmental/results/screen.json": "8c327776889ecb546b2c81305b8e33c6d3c428dcd5ad09f993c97425142d4be9",
+  "compartmental/results/theorem_coverage.json": "5906b07fa39e66cce7eebe79a0d553bf4af66529446313578acf6aa210a5e959",
+  "compartmental/build_paper_materials.py": "1ac9f87a80a0febc69961819845eca721b8f5cd9fb5692e7df328a8a463afea3",
+  "compartmental/reconstruct.py": "16ea2b7c0b57cd6f8783cb2d656f6d2d7d00fd0f0d401fb073df0cd3461b3d32",
+  "compartmental/audit_proof.py": "76c74e00d396764fe2af95c3c1beeb9db4ef6860cc0c58e386918b7dc944c2df",
+  "compartmental/screen.py": "10353b1d07d094c7957b9ca684451ba0fde223c7a10cf77adad9e66a3fb89e75",
+  "compartmental/symbolic_four.py": "f03f9c15b224a68eb938620a8e5186fe7491ebee2e8d857759b491760160b5d0"
+}

@@ -1,0 +1,1599 @@
+{
+  "date": "2026-10-27",
+  "leak_free_seeds": [
+    {
+      "n": 3,
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "leaks": [],
+      "input": 1,
+      "outputs": [
+        1,
+        2
+      ],
+      "parameters": [
+        "k1_2",
+        "k2_1",
+        "k2_3",
+        "k3_2",
+        "k1_3"
+      ],
+      "parameter_count": 5,
+      "coefficient_count": 6,
+      "coefficient_map": [
+        "k1_2*k2_3 + k1_2*k3_2 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k2_1*k3_2",
+        "k1_2 + k1_3 + k2_1 + k2_3 + k3_2",
+        "k2_1*k3_2",
+        "k2_1 + k2_3 + k3_2",
+        "k1_2*k3_2 + k1_3*k3_2",
+        "k1_2"
+      ],
+      "coefficient_labels": [
+        "den_s1",
+        "den_s2",
+        "num_y1_s0",
+        "num_y1_s1",
+        "num_y2_s0",
+        "num_y2_s1"
+      ],
+      "A": [
+        [
+          "-k1_2 - k1_3",
+          "k2_1",
+          "0"
+        ],
+        [
+          "k1_2",
+          "-k2_1 - k2_3",
+          "k3_2"
+        ],
+        [
+          "k1_3",
+          "k2_3",
+          "-k3_2"
+        ]
+      ],
+      "denominator": "s**3 + s**2*(k1_2 + k1_3 + k2_1 + k2_3 + k3_2) + s*(k1_2*k2_3 + k1_2*k3_2 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k2_1*k3_2)",
+      "numerators": {
+        "1": "k2_1*k3_2 + s**2 + s*(k2_1 + k2_3 + k3_2)",
+        "2": "k1_2*k3_2 + k1_2*s + k1_3*k3_2"
+      },
+      "rank_lower_bound": 5,
+      "rank_upper_bound": 5,
+      "minimal_realization_certified": true,
+      "trials": [
+        {
+          "seed": 7,
+          "point": {
+            "k1_2": 12,
+            "k2_1": 6,
+            "k2_3": 14,
+            "k3_2": 22,
+            "k1_3": 3
+          },
+          "jacobian_rank_mod_prime": 5,
+          "controllability_rank": 3,
+          "observability_rank": 3
+        },
+        {
+          "seed": 19,
+          "point": {
+            "k1_2": 23,
+            "k2_1": 3,
+            "k2_3": 27,
+            "k3_2": 18,
+            "k1_3": 5
+          },
+          "jacobian_rank_mod_prime": 5,
+          "controllability_rank": 3,
+          "observability_rank": 3
+        },
+        {
+          "seed": 43,
+          "point": {
+            "k1_2": 3,
+            "k2_1": 11,
+            "k2_3": 24,
+            "k3_2": 26,
+            "k1_3": 6
+          },
+          "jacobian_rank_mod_prime": 5,
+          "controllability_rank": 3,
+          "observability_rank": 3
+        }
+      ],
+      "full_rank_certificate": {
+        "point": {
+          "k1_2": 12,
+          "k2_1": 6,
+          "k2_3": 14,
+          "k3_2": 22,
+          "k1_3": 3
+        },
+        "jacobian_rows": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "integer_minor_determinant": "1980",
+        "controllability_determinant": "1746",
+        "observability_rows": [
+          0,
+          1,
+          3
+        ],
+        "observability_minor_determinant": "22"
+      },
+      "classification": "generic_local_identifiability_certified",
+      "global_classification": "not_tested"
+    },
+    {
+      "n": 3,
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "leaks": [],
+      "input": 1,
+      "outputs": [
+        1,
+        3
+      ],
+      "parameters": [
+        "k1_2",
+        "k2_1",
+        "k2_3",
+        "k3_2",
+        "k1_3"
+      ],
+      "parameter_count": 5,
+      "coefficient_count": 6,
+      "coefficient_map": [
+        "k1_2*k2_3 + k1_2*k3_2 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k2_1*k3_2",
+        "k1_2 + k1_3 + k2_1 + k2_3 + k3_2",
+        "k2_1*k3_2",
+        "k2_1 + k2_3 + k3_2",
+        "k1_2*k2_3 + k1_3*k2_1 + k1_3*k2_3",
+        "k1_3"
+      ],
+      "coefficient_labels": [
+        "den_s1",
+        "den_s2",
+        "num_y1_s0",
+        "num_y1_s1",
+        "num_y3_s0",
+        "num_y3_s1"
+      ],
+      "A": [
+        [
+          "-k1_2 - k1_3",
+          "k2_1",
+          "0"
+        ],
+        [
+          "k1_2",
+          "-k2_1 - k2_3",
+          "k3_2"
+        ],
+        [
+          "k1_3",
+          "k2_3",
+          "-k3_2"
+        ]
+      ],
+      "denominator": "s**3 + s**2*(k1_2 + k1_3 + k2_1 + k2_3 + k3_2) + s*(k1_2*k2_3 + k1_2*k3_2 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k2_1*k3_2)",
+      "numerators": {
+        "1": "k2_1*k3_2 + s**2 + s*(k2_1 + k2_3 + k3_2)",
+        "3": "k1_2*k2_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*s"
+      },
+      "rank_lower_bound": 5,
+      "rank_upper_bound": 5,
+      "minimal_realization_certified": true,
+      "trials": [
+        {
+          "seed": 7,
+          "point": {
+            "k1_2": 12,
+            "k2_1": 6,
+            "k2_3": 14,
+            "k3_2": 22,
+            "k1_3": 3
+          },
+          "jacobian_rank_mod_prime": 5,
+          "controllability_rank": 3,
+          "observability_rank": 3
+        },
+        {
+          "seed": 19,
+          "point": {
+            "k1_2": 23,
+            "k2_1": 3,
+            "k2_3": 27,
+            "k3_2": 18,
+            "k1_3": 5
+          },
+          "jacobian_rank_mod_prime": 5,
+          "controllability_rank": 3,
+          "observability_rank": 3
+        },
+        {
+          "seed": 43,
+          "point": {
+            "k1_2": 3,
+            "k2_1": 11,
+            "k2_3": 24,
+            "k3_2": 26,
+            "k1_3": 6
+          },
+          "jacobian_rank_mod_prime": 5,
+          "controllability_rank": 3,
+          "observability_rank": 3
+        }
+      ],
+      "full_rank_certificate": {
+        "point": {
+          "k1_2": 12,
+          "k2_1": 6,
+          "k2_3": 14,
+          "k3_2": 22,
+          "k1_3": 3
+        },
+        "jacobian_rows": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "integer_minor_determinant": "-1980",
+        "controllability_determinant": "1746",
+        "observability_rows": [
+          0,
+          1,
+          2
+        ],
+        "observability_minor_determinant": "-6"
+      },
+      "classification": "generic_local_identifiability_certified",
+      "global_classification": "not_tested"
+    },
+    {
+      "n": 4,
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "leaks": [],
+      "input": 1,
+      "outputs": [
+        1,
+        2
+      ],
+      "parameters": [
+        "k1_2",
+        "k2_1",
+        "k2_3",
+        "k3_2",
+        "k3_4",
+        "k4_3",
+        "k1_3"
+      ],
+      "parameter_count": 7,
+      "coefficient_count": 9,
+      "coefficient_map": [
+        "k1_2*k2_3*k3_4 + k1_2*k2_3*k4_3 + k1_2*k3_2*k4_3 + k1_3*k2_1*k3_4 + k1_3*k2_1*k4_3 + k1_3*k2_3*k3_4 + k1_3*k2_3*k4_3 + k1_3*k3_2*k4_3 + k2_1*k3_2*k4_3",
+        "k1_2*k2_3 + k1_2*k3_2 + k1_2*k3_4 + k1_2*k4_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k1_3*k3_4 + k1_3*k4_3 + k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3",
+        "k1_2 + k1_3 + k2_1 + k2_3 + k3_2 + k3_4 + k4_3",
+        "k2_1*k3_2*k4_3",
+        "k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3",
+        "k2_1 + k2_3 + k3_2 + k3_4 + k4_3",
+        "k1_2*k3_2*k4_3 + k1_3*k3_2*k4_3",
+        "k1_2*k3_2 + k1_2*k3_4 + k1_2*k4_3 + k1_3*k3_2",
+        "k1_2"
+      ],
+      "coefficient_labels": [
+        "den_s1",
+        "den_s2",
+        "den_s3",
+        "num_y1_s0",
+        "num_y1_s1",
+        "num_y1_s2",
+        "num_y2_s0",
+        "num_y2_s1",
+        "num_y2_s2"
+      ],
+      "A": [
+        [
+          "-k1_2 - k1_3",
+          "k2_1",
+          "0",
+          "0"
+        ],
+        [
+          "k1_2",
+          "-k2_1 - k2_3",
+          "k3_2",
+          "0"
+        ],
+        [
+          "k1_3",
+          "k2_3",
+          "-k3_2 - k3_4",
+          "k4_3"
+        ],
+        [
+          "0",
+          "0",
+          "k3_4",
+          "-k4_3"
+        ]
+      ],
+      "denominator": "s**4 + s**3*(k1_2 + k1_3 + k2_1 + k2_3 + k3_2 + k3_4 + k4_3) + s**2*(k1_2*k2_3 + k1_2*k3_2 + k1_2*k3_4 + k1_2*k4_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k1_3*k3_4 + k1_3*k4_3 + k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3) + s*(k1_2*k2_3*k3_4 + k1_2*k2_3*k4_3 + k1_2*k3_2*k4_3 + k1_3*k2_1*k3_4 + k1_3*k2_1*k4_3 + k1_3*k2_3*k3_4 + k1_3*k2_3*k4_3 + k1_3*k3_2*k4_3 + k2_1*k3_2*k4_3)",
+      "numerators": {
+        "1": "k2_1*k3_2*k4_3 + s**3 + s**2*(k2_1 + k2_3 + k3_2 + k3_4 + k4_3) + s*(k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3)",
+        "2": "k1_2*k3_2*k4_3 + k1_2*s**2 + k1_3*k3_2*k4_3 + s*(k1_2*k3_2 + k1_2*k3_4 + k1_2*k4_3 + k1_3*k3_2)"
+      },
+      "rank_lower_bound": 7,
+      "rank_upper_bound": 7,
+      "minimal_realization_certified": true,
+      "trials": [
+        {
+          "seed": 7,
+          "point": {
+            "k1_2": 12,
+            "k2_1": 6,
+            "k2_3": 14,
+            "k3_2": 22,
+            "k3_4": 3,
+            "k4_3": 4,
+            "k1_3": 28
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        },
+        {
+          "seed": 19,
+          "point": {
+            "k1_2": 23,
+            "k2_1": 3,
+            "k2_3": 27,
+            "k3_2": 18,
+            "k3_4": 5,
+            "k4_3": 18,
+            "k1_3": 8
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        },
+        {
+          "seed": 43,
+          "point": {
+            "k1_2": 3,
+            "k2_1": 11,
+            "k2_3": 24,
+            "k3_2": 26,
+            "k3_4": 6,
+            "k4_3": 16,
+            "k1_3": 13
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        }
+      ],
+      "full_rank_certificate": {
+        "point": {
+          "k1_2": 12,
+          "k2_1": 6,
+          "k2_3": 14,
+          "k3_2": 22,
+          "k3_4": 3,
+          "k4_3": 4,
+          "k1_3": 28
+        },
+        "jacobian_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "integer_minor_determinant": "1483130880",
+        "controllability_determinant": "-31592064",
+        "observability_rows": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "observability_minor_determinant": "1936"
+      },
+      "classification": "generic_local_identifiability_certified",
+      "global_classification": "not_tested"
+    },
+    {
+      "n": 4,
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "leaks": [],
+      "input": 1,
+      "outputs": [
+        1,
+        3
+      ],
+      "parameters": [
+        "k1_2",
+        "k2_1",
+        "k2_3",
+        "k3_2",
+        "k3_4",
+        "k4_3",
+        "k1_3"
+      ],
+      "parameter_count": 7,
+      "coefficient_count": 9,
+      "coefficient_map": [
+        "k1_2*k2_3*k3_4 + k1_2*k2_3*k4_3 + k1_2*k3_2*k4_3 + k1_3*k2_1*k3_4 + k1_3*k2_1*k4_3 + k1_3*k2_3*k3_4 + k1_3*k2_3*k4_3 + k1_3*k3_2*k4_3 + k2_1*k3_2*k4_3",
+        "k1_2*k2_3 + k1_2*k3_2 + k1_2*k3_4 + k1_2*k4_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k1_3*k3_4 + k1_3*k4_3 + k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3",
+        "k1_2 + k1_3 + k2_1 + k2_3 + k3_2 + k3_4 + k4_3",
+        "k2_1*k3_2*k4_3",
+        "k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3",
+        "k2_1 + k2_3 + k3_2 + k3_4 + k4_3",
+        "k1_2*k2_3*k4_3 + k1_3*k2_1*k4_3 + k1_3*k2_3*k4_3",
+        "k1_2*k2_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k4_3",
+        "k1_3"
+      ],
+      "coefficient_labels": [
+        "den_s1",
+        "den_s2",
+        "den_s3",
+        "num_y1_s0",
+        "num_y1_s1",
+        "num_y1_s2",
+        "num_y3_s0",
+        "num_y3_s1",
+        "num_y3_s2"
+      ],
+      "A": [
+        [
+          "-k1_2 - k1_3",
+          "k2_1",
+          "0",
+          "0"
+        ],
+        [
+          "k1_2",
+          "-k2_1 - k2_3",
+          "k3_2",
+          "0"
+        ],
+        [
+          "k1_3",
+          "k2_3",
+          "-k3_2 - k3_4",
+          "k4_3"
+        ],
+        [
+          "0",
+          "0",
+          "k3_4",
+          "-k4_3"
+        ]
+      ],
+      "denominator": "s**4 + s**3*(k1_2 + k1_3 + k2_1 + k2_3 + k3_2 + k3_4 + k4_3) + s**2*(k1_2*k2_3 + k1_2*k3_2 + k1_2*k3_4 + k1_2*k4_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k1_3*k3_4 + k1_3*k4_3 + k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3) + s*(k1_2*k2_3*k3_4 + k1_2*k2_3*k4_3 + k1_2*k3_2*k4_3 + k1_3*k2_1*k3_4 + k1_3*k2_1*k4_3 + k1_3*k2_3*k3_4 + k1_3*k2_3*k4_3 + k1_3*k3_2*k4_3 + k2_1*k3_2*k4_3)",
+      "numerators": {
+        "1": "k2_1*k3_2*k4_3 + s**3 + s**2*(k2_1 + k2_3 + k3_2 + k3_4 + k4_3) + s*(k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3)",
+        "3": "k1_2*k2_3*k4_3 + k1_3*k2_1*k4_3 + k1_3*k2_3*k4_3 + k1_3*s**2 + s*(k1_2*k2_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k4_3)"
+      },
+      "rank_lower_bound": 7,
+      "rank_upper_bound": 7,
+      "minimal_realization_certified": true,
+      "trials": [
+        {
+          "seed": 7,
+          "point": {
+            "k1_2": 12,
+            "k2_1": 6,
+            "k2_3": 14,
+            "k3_2": 22,
+            "k3_4": 3,
+            "k4_3": 4,
+            "k1_3": 28
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        },
+        {
+          "seed": 19,
+          "point": {
+            "k1_2": 23,
+            "k2_1": 3,
+            "k2_3": 27,
+            "k3_2": 18,
+            "k3_4": 5,
+            "k4_3": 18,
+            "k1_3": 8
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        },
+        {
+          "seed": 43,
+          "point": {
+            "k1_2": 3,
+            "k2_1": 11,
+            "k2_3": 24,
+            "k3_2": 26,
+            "k3_4": 6,
+            "k4_3": 16,
+            "k1_3": 13
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        }
+      ],
+      "full_rank_certificate": {
+        "point": {
+          "k1_2": 12,
+          "k2_1": 6,
+          "k2_3": 14,
+          "k3_2": 22,
+          "k3_4": 3,
+          "k4_3": 4,
+          "k1_3": 28
+        },
+        "jacobian_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "integer_minor_determinant": "-1634282496",
+        "controllability_determinant": "-31592064",
+        "observability_rows": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "observability_minor_determinant": "-24"
+      },
+      "classification": "generic_local_identifiability_certified",
+      "global_classification": "not_tested"
+    },
+    {
+      "n": 4,
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "leaks": [],
+      "input": 1,
+      "outputs": [
+        1,
+        4
+      ],
+      "parameters": [
+        "k1_2",
+        "k2_1",
+        "k2_3",
+        "k3_2",
+        "k3_4",
+        "k4_3",
+        "k1_3"
+      ],
+      "parameter_count": 7,
+      "coefficient_count": 8,
+      "coefficient_map": [
+        "k1_2*k2_3*k3_4 + k1_2*k2_3*k4_3 + k1_2*k3_2*k4_3 + k1_3*k2_1*k3_4 + k1_3*k2_1*k4_3 + k1_3*k2_3*k3_4 + k1_3*k2_3*k4_3 + k1_3*k3_2*k4_3 + k2_1*k3_2*k4_3",
+        "k1_2*k2_3 + k1_2*k3_2 + k1_2*k3_4 + k1_2*k4_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k1_3*k3_4 + k1_3*k4_3 + k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3",
+        "k1_2 + k1_3 + k2_1 + k2_3 + k3_2 + k3_4 + k4_3",
+        "k2_1*k3_2*k4_3",
+        "k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3",
+        "k2_1 + k2_3 + k3_2 + k3_4 + k4_3",
+        "k1_2*k2_3*k3_4 + k1_3*k2_1*k3_4 + k1_3*k2_3*k3_4",
+        "k1_3*k3_4"
+      ],
+      "coefficient_labels": [
+        "den_s1",
+        "den_s2",
+        "den_s3",
+        "num_y1_s0",
+        "num_y1_s1",
+        "num_y1_s2",
+        "num_y4_s0",
+        "num_y4_s1"
+      ],
+      "A": [
+        [
+          "-k1_2 - k1_3",
+          "k2_1",
+          "0",
+          "0"
+        ],
+        [
+          "k1_2",
+          "-k2_1 - k2_3",
+          "k3_2",
+          "0"
+        ],
+        [
+          "k1_3",
+          "k2_3",
+          "-k3_2 - k3_4",
+          "k4_3"
+        ],
+        [
+          "0",
+          "0",
+          "k3_4",
+          "-k4_3"
+        ]
+      ],
+      "denominator": "s**4 + s**3*(k1_2 + k1_3 + k2_1 + k2_3 + k3_2 + k3_4 + k4_3) + s**2*(k1_2*k2_3 + k1_2*k3_2 + k1_2*k3_4 + k1_2*k4_3 + k1_3*k2_1 + k1_3*k2_3 + k1_3*k3_2 + k1_3*k3_4 + k1_3*k4_3 + k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3) + s*(k1_2*k2_3*k3_4 + k1_2*k2_3*k4_3 + k1_2*k3_2*k4_3 + k1_3*k2_1*k3_4 + k1_3*k2_1*k4_3 + k1_3*k2_3*k3_4 + k1_3*k2_3*k4_3 + k1_3*k3_2*k4_3 + k2_1*k3_2*k4_3)",
+      "numerators": {
+        "1": "k2_1*k3_2*k4_3 + s**3 + s**2*(k2_1 + k2_3 + k3_2 + k3_4 + k4_3) + s*(k2_1*k3_2 + k2_1*k3_4 + k2_1*k4_3 + k2_3*k3_4 + k2_3*k4_3 + k3_2*k4_3)",
+        "4": "k1_2*k2_3*k3_4 + k1_3*k2_1*k3_4 + k1_3*k2_3*k3_4 + k1_3*k3_4*s"
+      },
+      "rank_lower_bound": 7,
+      "rank_upper_bound": 7,
+      "minimal_realization_certified": true,
+      "trials": [
+        {
+          "seed": 7,
+          "point": {
+            "k1_2": 12,
+            "k2_1": 6,
+            "k2_3": 14,
+            "k3_2": 22,
+            "k3_4": 3,
+            "k4_3": 4,
+            "k1_3": 28
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        },
+        {
+          "seed": 19,
+          "point": {
+            "k1_2": 23,
+            "k2_1": 3,
+            "k2_3": 27,
+            "k3_2": 18,
+            "k3_4": 5,
+            "k4_3": 18,
+            "k1_3": 8
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        },
+        {
+          "seed": 43,
+          "point": {
+            "k1_2": 3,
+            "k2_1": 11,
+            "k2_3": 24,
+            "k3_2": 26,
+            "k3_4": 6,
+            "k4_3": 16,
+            "k1_3": 13
+          },
+          "jacobian_rank_mod_prime": 7,
+          "controllability_rank": 4,
+          "observability_rank": 4
+        }
+      ],
+      "full_rank_certificate": {
+        "point": {
+          "k1_2": 12,
+          "k2_1": 6,
+          "k2_3": 14,
+          "k3_2": 22,
+          "k3_4": 3,
+          "k4_3": 4,
+          "k1_3": 28
+        },
+        "jacobian_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "integer_minor_determinant": "151151616",
+        "controllability_determinant": "-31592064",
+        "observability_rows": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "observability_minor_determinant": "18"
+      },
+      "classification": "generic_local_identifiability_certified",
+      "global_classification": "not_tested"
+    }
+  ],
+  "locally_identifiable_lifts": [
+    {
+      "n": 3,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        2
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 3,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 3,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        2,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 3,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        2
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 3,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 3,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        2,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 3,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        2
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 3,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 3,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        2,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        2
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        2,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        4
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        2,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        3,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        2
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        2,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        4
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        2,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        3,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        2
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        2,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        4
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        2,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        3,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        4
+      ],
+      "outputs": [
+        1,
+        2
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        4
+      ],
+      "outputs": [
+        1,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        4
+      ],
+      "outputs": [
+        1,
+        2,
+        3
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        4
+      ],
+      "outputs": [
+        1,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        4
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        4
+      ],
+      "outputs": [
+        1,
+        2,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        4
+      ],
+      "outputs": [
+        1,
+        3,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        3
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    },
+    {
+      "n": 4,
+      "leaks": [
+        4
+      ],
+      "outputs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "seed_outputs": [
+        1,
+        2
+      ],
+      "lift": [
+        "2019 Theorem 4.3: add one leak",
+        "2019 Proposition 4.1: add remaining outputs"
+      ]
+    }
+  ],
+  "coefficient_count_obstructions": [
+    {
+      "n": 3,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1
+      ],
+      "reason": "coefficient dimension obstruction, not a new graph classification"
+    },
+    {
+      "n": 3,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1
+      ],
+      "reason": "coefficient dimension obstruction, not a new graph classification"
+    },
+    {
+      "n": 3,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1
+      ],
+      "reason": "coefficient dimension obstruction, not a new graph classification"
+    },
+    {
+      "n": 4,
+      "leaks": [
+        1
+      ],
+      "outputs": [
+        1
+      ],
+      "reason": "coefficient dimension obstruction, not a new graph classification"
+    },
+    {
+      "n": 4,
+      "leaks": [
+        2
+      ],
+      "outputs": [
+        1
+      ],
+      "reason": "coefficient dimension obstruction, not a new graph classification"
+    },
+    {
+      "n": 4,
+      "leaks": [
+        3
+      ],
+      "outputs": [
+        1
+      ],
+      "reason": "coefficient dimension obstruction, not a new graph classification"
+    },
+    {
+      "n": 4,
+      "leaks": [
+        4
+      ],
+      "outputs": [
+        1
+      ],
+      "reason": "coefficient dimension obstruction, not a new graph classification"
+    }
+  ],
+  "global_identifiability_degree_claim": false,
+  "general_n_theorem_claim": false,
+  "priority": "prove leak-free family with outputs {1,j} before global fiber enumeration"
+}

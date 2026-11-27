@@ -1,0 +1,7 @@
+﻿case_id,candidate_id,c,d,tail_json,strictly_positive,both_transfers_exact
+n3_seed7,1,18,17,[],True,True
+n3_seed19,1,14,4,[],True,True
+n4_seed7,1,437/24,6433/456,"[[""1478609/122227"", ""106704/6433""]]",True,True
+n4_seed7,2,14,13,"[[""16"", ""18""]]",True,True
+n4_seed19,1,0,120/11,"[[""2507/110"", ""33/10""]]",False,True
+n4_seed19,2,13,18,"[[""4"", ""2""]]",True,True

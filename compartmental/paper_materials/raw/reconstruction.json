@@ -1,0 +1,457 @@
+{
+  "date": "2026-10-27",
+  "exact_cases": 12,
+  "n_range": [
+    3,
+    8
+  ],
+  "seeds": [
+    7,
+    19
+  ],
+  "candidate_proof_bound": "at most n-2 nondegenerate candidates, not equality",
+  "novelty_confirmed": false,
+  "records": [
+    {
+      "n": 3,
+      "seed": 7,
+      "entrance": [
+        "18",
+        "11",
+        "11"
+      ],
+      "c": "18",
+      "d": "17",
+      "tail": [],
+      "candidate_polynomial": "11*s + 643",
+      "degree": 1,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true,
+      "candidates": [
+        {
+          "c": "18",
+          "d": "17",
+          "tail": [],
+          "positive": true,
+          "same_both_transfers": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "seed": 19,
+      "entrance": [
+        "7",
+        "3",
+        "19"
+      ],
+      "c": "14",
+      "d": "4",
+      "tail": [],
+      "candidate_polynomial": "19*s + 421",
+      "degree": 1,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true,
+      "candidates": [
+        {
+          "c": "14",
+          "d": "4",
+          "tail": [],
+          "positive": true,
+          "same_both_transfers": true
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "entrance": [
+        "5",
+        "11",
+        "19"
+      ],
+      "c": "14",
+      "d": "13",
+      "tail": [
+        [
+          "16",
+          "18"
+        ]
+      ],
+      "candidate_polynomial": "19*s**2 + 1191*s + 18530",
+      "degree": 2,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true,
+      "candidates": [
+        {
+          "c": "437/24",
+          "d": "6433/456",
+          "tail": [
+            [
+              "1478609/122227",
+              "106704/6433"
+            ]
+          ],
+          "positive": true,
+          "same_both_transfers": true
+        },
+        {
+          "c": "14",
+          "d": "13",
+          "tail": [
+            [
+              "16",
+              "18"
+            ]
+          ],
+          "positive": true,
+          "same_both_transfers": true
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "seed": 19,
+      "entrance": [
+        "6",
+        "6",
+        "11"
+      ],
+      "c": "13",
+      "d": "18",
+      "tail": [
+        [
+          "4",
+          "2"
+        ]
+      ],
+      "candidate_polynomial": "11*s**2 + 353*s + 1722",
+      "degree": 2,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true,
+      "candidates": [
+        {
+          "c": "0",
+          "d": "120/11",
+          "tail": [
+            [
+              "2507/110",
+              "33/10"
+            ]
+          ],
+          "positive": false,
+          "same_both_transfers": true
+        },
+        {
+          "c": "13",
+          "d": "18",
+          "tail": [
+            [
+              "4",
+              "2"
+            ]
+          ],
+          "positive": true,
+          "same_both_transfers": true
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "seed": 7,
+      "entrance": [
+        "17",
+        "6",
+        "17"
+      ],
+      "c": "9",
+      "d": "16",
+      "tail": [
+        [
+          "13",
+          "5"
+        ],
+        [
+          "13",
+          "8"
+        ]
+      ],
+      "candidate_polynomial": "17*s**3 + 1071*s**2 + 21233*s + 127704",
+      "degree": 3,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true
+    },
+    {
+      "n": 5,
+      "seed": 19,
+      "entrance": [
+        "16",
+        "2",
+        "12"
+      ],
+      "c": "9",
+      "d": "6",
+      "tail": [
+        [
+          "11",
+          "19"
+        ],
+        [
+          "9",
+          "3"
+        ]
+      ],
+      "candidate_polynomial": "12*s**3 + 780*s**2 + 13860*s + 52164",
+      "degree": 3,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "entrance": [
+        "4",
+        "5",
+        "6"
+      ],
+      "c": "12",
+      "d": "3",
+      "tail": [
+        [
+          "7",
+          "18"
+        ],
+        [
+          "9",
+          "2"
+        ],
+        [
+          "7",
+          "5"
+        ]
+      ],
+      "candidate_polynomial": "6*s**4 + 438*s**3 + 10386*s**2 + 85686*s + 150900",
+      "degree": 4,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true
+    },
+    {
+      "n": 6,
+      "seed": 19,
+      "entrance": [
+        "18",
+        "2",
+        "6"
+      ],
+      "c": "17",
+      "d": "7",
+      "tail": [
+        [
+          "19",
+          "2"
+        ],
+        [
+          "9",
+          "6"
+        ],
+        [
+          "5",
+          "6"
+        ]
+      ],
+      "candidate_polynomial": "6*s**4 + 702*s**3 + 23718*s**2 + 294282*s + 1107540",
+      "degree": 4,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true
+    },
+    {
+      "n": 7,
+      "seed": 7,
+      "entrance": [
+        "2",
+        "12",
+        "18"
+      ],
+      "c": "19",
+      "d": "16",
+      "tail": [
+        [
+          "2",
+          "18"
+        ],
+        [
+          "18",
+          "19"
+        ],
+        [
+          "11",
+          "5"
+        ],
+        [
+          "17",
+          "16"
+        ]
+      ],
+      "candidate_polynomial": "18*s**5 + 2504*s**4 + 125150*s**3 + 2674072*s**2 + 21430832*s + 27623408",
+      "degree": 5,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true
+    },
+    {
+      "n": 7,
+      "seed": 19,
+      "entrance": [
+        "10",
+        "5",
+        "7"
+      ],
+      "c": "18",
+      "d": "10",
+      "tail": [
+        [
+          "15",
+          "12"
+        ],
+        [
+          "15",
+          "19"
+        ],
+        [
+          "19",
+          "18"
+        ],
+        [
+          "13",
+          "15"
+        ]
+      ],
+      "candidate_polynomial": "7*s**5 + 1223*s**4 + 78974*s**3 + 2293363*s**2 + 28502337*s + 108765360",
+      "degree": 5,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true
+    },
+    {
+      "n": 8,
+      "seed": 7,
+      "entrance": [
+        "13",
+        "5",
+        "7"
+      ],
+      "c": "9",
+      "d": "11",
+      "tail": [
+        [
+          "7",
+          "19"
+        ],
+        [
+          "6",
+          "3"
+        ],
+        [
+          "7",
+          "14"
+        ],
+        [
+          "5",
+          "6"
+        ],
+        [
+          "16",
+          "13"
+        ]
+      ],
+      "candidate_polynomial": "7*s**6 + 887*s**5 + 43229*s**4 + 997199*s**3 + 10616974*s**2 + 41256994*s + 42269430",
+      "degree": 6,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true
+    },
+    {
+      "n": 8,
+      "seed": 19,
+      "entrance": [
+        "13",
+        "7",
+        "6"
+      ],
+      "c": "11",
+      "d": "13",
+      "tail": [
+        [
+          "6",
+          "11"
+        ],
+        [
+          "10",
+          "12"
+        ],
+        [
+          "11",
+          "8"
+        ],
+        [
+          "18",
+          "10"
+        ],
+        [
+          "16",
+          "17"
+        ]
+      ],
+      "candidate_polynomial": "6*s**6 + 965*s**5 + 60055*s**4 + 1802595*s**3 + 26258539*s**2 + 158972400*s + 216683280",
+      "degree": 6,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true
+    }
+  ],
+  "positive_ambiguities": [
+    {
+      "n": 4,
+      "seed": 7,
+      "entrance": [
+        "5",
+        "11",
+        "19"
+      ],
+      "c": "14",
+      "d": "13",
+      "tail": [
+        [
+          "16",
+          "18"
+        ]
+      ],
+      "candidate_polynomial": "19*s**2 + 1191*s + 18530",
+      "degree": 2,
+      "exact_reconstruction": true,
+      "tail_factor_identity": true,
+      "candidates": [
+        {
+          "c": "437/24",
+          "d": "6433/456",
+          "tail": [
+            [
+              "1478609/122227",
+              "106704/6433"
+            ]
+          ],
+          "positive": true,
+          "same_both_transfers": true
+        },
+        {
+          "c": "14",
+          "d": "13",
+          "tail": [
+            [
+              "16",
+              "18"
+            ]
+          ],
+          "positive": true,
+          "same_both_transfers": true
+        }
+      ]
+    }
+  ]
+}

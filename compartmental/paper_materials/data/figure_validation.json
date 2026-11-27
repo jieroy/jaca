@@ -1,0 +1,17 @@
+{
+  "exact_cases": 12,
+  "all_true_branches_pass": true,
+  "complete_root_enumeration_n": [
+    3,
+    4
+  ],
+  "complete_root_enumeration_n_ge_5": false,
+  "observed_step_max_abs_difference": 3.885780586188048e-16,
+  "mass_balance_max_abs_error": 7.771561172376096e-16,
+  "full_transfer_pair_exactly_equal": true,
+  "trajectory_input": "unit step u(t)=1, zero initial state",
+  "trajectory_units": "arbitrary; illustrative controlled model, not physiological calibration",
+  "phase_slice": "deterministic algebraic illustration, not random sampling or prevalence estimate",
+  "novelty_confirmed": false,
+  "external_software_validation": false
+}

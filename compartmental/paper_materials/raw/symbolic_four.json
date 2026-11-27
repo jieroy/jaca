@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-27",
+  "symbolic_involution_verified": true,
+  "same_transfer_pair_verified": true,
+  "transformed_rates": {
+    "c": "e*(-b + p + q)/(a + e)",
+    "d": "(-a**2*c - a*b*e - a*c*e + a*d*e + a*e*p + a*e*q + d*e**2)/(e*(a + e))",
+    "p": "(-a**3*c**2 - 2*a**2*b*c*e - 2*a**2*c**2*e + a**2*c*d*e + a**2*c*e*p + a**2*c*e*q - a*b**2*e**2 - 2*a*b*c*e**2 + a*b*d*e**2 + a*b*e**2*p + a*b*e**2*q - a*c**2*e**2 + 2*a*c*d*e**2 + a*c*e**2*p + a*c*e**2*q - a*d*e**2*q + b*d*e**3 + c*d*e**3 - d*e**3*q)/(e*(-a**2*c - a*b*e - a*c*e + a*d*e + a*e*p + a*e*q + d*e**2))",
+    "q": "d*e*q*(a + e)/(-a**2*c - a*b*e - a*c*e + a*d*e + a*e*p + a*e*q + d*e**2)"
+  },
+  "positive_point": {
+    "a": 5,
+    "b": 11,
+    "e": 19,
+    "c": 14,
+    "d": 13,
+    "p": 16,
+    "q": 18
+  },
+  "positive_alternative": {
+    "c": "437/24",
+    "d": "6433/456",
+    "p": "1478609/122227",
+    "q": "106704/6433"
+  },
+  "interpretation": "generic two complex nondegenerate branches conditional on finite-fiber proof; positive branch count not constant",
+  "novelty_confirmed": false
+}

@@ -1,0 +1,13 @@
+﻿case_id,n,seed,candidate_polynomial_degree,true_branch_recovered,factor_identity_exact,complete_candidate_enumeration,enumerated_candidates,positive_candidates
+n3_seed7,3,7,1,True,True,True,1,1
+n3_seed19,3,19,1,True,True,True,1,1
+n4_seed7,4,7,2,True,True,True,2,2
+n4_seed19,4,19,2,True,True,True,2,1
+n5_seed7,5,7,3,True,True,False,,
+n5_seed19,5,19,3,True,True,False,,
+n6_seed7,6,7,4,True,True,False,,
+n6_seed19,6,19,4,True,True,False,,
+n7_seed7,7,7,5,True,True,False,,
+n7_seed19,7,19,5,True,True,False,,
+n8_seed7,8,7,6,True,True,False,,
+n8_seed19,8,19,6,True,True,False,,
